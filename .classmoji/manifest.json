@@ -1,0 +1,28 @@
+{
+  "repositories": {
+    "ternre-beziehungen": {
+      "pages": [],
+      "slides": [],
+      "assignments": {
+        "11-beziehung": {
+          "pages": [],
+          "slides": []
+        },
+        "social-media": {
+          "pages": [],
+          "slides": []
+        },
+        "ternre-beziehungen": {
+          "pages": [],
+          "slides": []
+        }
+      }
+    }
+  },
+  "general": {
+    "pages": [
+      "11-beziehungen"
+    ],
+    "slides": []
+  }
+}

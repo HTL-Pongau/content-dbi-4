@@ -4,11 +4,149 @@
       "id": "p1",
       "type": "paragraph",
       "props": {
-        "textColor": "default",
         "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Überlege dir folgenden Anforderung: In Österreichen leben Personen. Jede Person hat Vor- und Nachname, sowie Geburtsdatum und SVNR. Ausserdem gibt es Gemeinden, mit Name und Gemeindenummer. Jede Gemeinde muss einem Bundesland zugeordnet werden. Jede Person kann in maximal einer Gemeinde den Hauptwohnsitz anmelden. Nun zum eigentlichen Thema der Übung: Jede Gemeinde hat genau einen Bürgermeister. Eine Person kann in maximal einger Gemeinde Bürgermeister werden. ",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "1f7553bb-7b4f-4fb0-b724-a62aed5cd942",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
         "textAlignment": "left"
       },
       "content": [],
+      "children": []
+    },
+    {
+      "id": "54c09702-0716-4f15-901f-662e0d4b5b8e",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1) Lege in Obsidian eine Notiz mit dem Namen ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Bürgermeister_Nachname",
+          "styles": {
+            "code": true
+          }
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "71ca05b5-8fdb-4a78-ac99-39eb41998974",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "an. ",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "0974124e-571e-4441-90db-9436a883c758",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2) Kopiere die Anforderungsdefiniton an den Anfang, erstelle ein neues Excalidraw, zeichne das ER-Modell und füge es unterhalb ein.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "1c72ad32-58af-4fd0-bc37-d450612256a7",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "3) Relationenmodell: Transformiere das ER ins Relationenmodell, so wie letztes Jahr besprochen und gelernt.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "117b1380-e420-4fcd-b8c3-1df1e87ae6c2",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "4) ",
+          "styles": {}
+        },
+        {
+          "type": "text",
+          "text": "Fokus 1:1 Beziehung",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "type": "text",
+          "text": " Welche 2 Möglichkeiten gibt es bei der Transformation? Schreibe beide auf und diskutiere welchen Vorteil jede der beiden Varianten hat.",
+          "styles": {}
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "0120a8e5-5ea1-4fa9-a381-5c3905fd6960",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "5) Erstelle das DDL Skript für Postgres. Du kannst KI zur Unterstützung verwenden. Fokus ist einfache Lesbarkeit, erkläre wo NOT NULL und UNIQUE wichtig sind um die obigen Anforderungen korrekt abbilden zu können. ",
+          "styles": {}
+        }
+      ],
       "children": []
     }
   ]

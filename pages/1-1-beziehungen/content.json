@@ -126,7 +126,7 @@
         },
         {
           "type": "text",
-          "text": " Welche 2 Möglichkeiten gibt es bei der Transformation? Schreibe beide auf und diskutiere welchen Vorteil jede der beiden Varianten hat.",
+          "text": " Welche 2 Möglichkeiten gibt es bei der Transformation? Schreibe beide auf und diskutiere welchen Vorteil jede der beiden Varianten hat. Gibt es eine Variante, welche die Anforderungen nicht abdecken würden. Oft wird gesagt bei 1:1 Beziehungen kann man eine Entität in die andere integrieren? Stimmst du dieser Aussage zu?",
           "styles": {}
         }
       ],
@@ -147,6 +147,17 @@
           "styles": {}
         }
       ],
+      "children": []
+    },
+    {
+      "id": "e29d5bbc-82ee-4a35-8390-27e1aab6ea2e",
+      "type": "paragraph",
+      "props": {
+        "backgroundColor": "default",
+        "textColor": "default",
+        "textAlignment": "left"
+      },
+      "content": [],
       "children": []
     }
   ]
